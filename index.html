@@ -1,156 +1,263 @@
 ---
 layout: default
 title: Home
-description: Portfolio of Lokman Sharif — backend developer and competitive programmer based in Dhaka, Bangladesh.
+description: Portfolio of Lokman Sharif, backend developer and competitive programmer based in Dhaka, Bangladesh.
 ---
-<main id="main" class="container">
+<main id="main">
   <!-- Hero -->
   <section class="hero" aria-labelledby="hero-title">
-    <span class="status-pill"><span class="status-dot" aria-hidden="true"></span> Open to internships &amp; collaboration</span>
-    <p class="hero-eyebrow">Hi, I'm</p>
-    <h1 id="hero-title">Lokman <span class="gradient-text">Sharif</span></h1>
-    <p class="subtitle">Backend Developer · Competitive Programmer</p>
-    <p class="lead">Self-taught programmer in Dhaka, Bangladesh. I build backend systems from first principles — a Redis clone, a custom web framework, and scalable APIs.</p>
-    <div class="hero-actions">
-      <a class="button" href="#projects">View Projects</a>
-      <a class="button button-ghost" href="#contact">Get in Touch</a>
+    <div class="hero__field" aria-hidden="true">
+      <canvas id="field" data-field aria-hidden="true"></canvas>
+    </div>
+    <div class="container hero__inner">
+      <h1 id="hero-title">Lokman Sharif</h1>
+      <p class="lead">Backend developer and competitive programmer in Dhaka, building systems from first principles.</p>
+      <div class="hero__actions">
+        <a class="key key--primary" href="#projects">View projects</a>
+        <a class="link-quiet" href="#contact">Get in touch</a>
+      </div>
     </div>
   </section>
 
-  <!-- About -->
-  <section id="about" class="section">
-    <div class="section-head">
-      <span class="section-eyebrow">Who I am</span>
-      <h2>About</h2>
+  <!-- Work -->
+  <section id="work" class="section">
+    <div class="container">
+      <div class="head">
+        <h2>What I do</h2>
+        <p class="lead">Self-taught, with a competitive programming background and a bias for building from scratch.</p>
+      </div>
+      <p>
+        I build backend systems from first principles and work across the modern stack: FastAPI, PostgreSQL,
+        MongoDB, Kafka and Docker, with emerging AI tooling like retrieval-augmented generation and agentic systems.
+        A top-1,300 global finish in Meta Hacker Cup 2025 sits beside national inter-university contest experience.
+      </p>
     </div>
-    <p>
-      I'm a self-taught programmer with a strong competitive programming background, including a
-      <strong>top-1,300 global ranking in Meta Hacker Cup 2025</strong> and national inter-university contest experience.
-      I like building backend systems from first principles and work across the modern backend stack —
-      FastAPI, PostgreSQL, MongoDB, Kafka, and Docker — along with emerging AI tooling like RAG and agentic systems.
-    </p>
   </section>
 
-  <!-- Skills -->
-  <section id="skills" class="section">
-    <div class="section-head">
-      <span class="section-eyebrow">What I use</span>
-      <h2>Skills</h2>
-    </div>
-    <div class="skill-groups">
-      <div class="skill-group">
-        <h3>Languages</h3>
-        <ul class="tags"><li>Python</li><li>C++</li></ul>
+  <!-- Stack -->
+  <section id="stack" class="section section--well">
+    <div class="container">
+      <div class="head">
+        <h2>The stack</h2>
+        <p class="lead">What I reach for, by layer.</p>
       </div>
-      <div class="skill-group">
-        <h3>Frameworks</h3>
-        <ul class="tags"><li>FastAPI</li></ul>
-      </div>
-      <div class="skill-group">
-        <h3>Databases</h3>
-        <ul class="tags"><li>PostgreSQL</li><li>MongoDB</li><li>Redis</li><li>Elasticsearch</li></ul>
-      </div>
-      <div class="skill-group">
-        <h3>Infrastructure &amp; DevOps</h3>
-        <ul class="tags"><li>Docker</li><li>AWS (EC2)</li><li>CI/CD</li><li>Linux Networking</li></ul>
-      </div>
-      <div class="skill-group">
-        <h3>Messaging &amp; APIs</h3>
-        <ul class="tags"><li>Kafka</li><li>GraphQL</li><li>JWT Authentication</li></ul>
-      </div>
-      <div class="skill-group">
-        <h3>AI / ML</h3>
-        <ul class="tags"><li>RAG</li><li>Agentic Systems</li></ul>
-      </div>
+      <table class="table">
+        <tbody>
+          <tr><th scope="row">Languages</th><td>Python, C++</td></tr>
+          <tr><th scope="row">Frameworks</th><td>FastAPI</td></tr>
+          <tr><th scope="row">Databases</th><td>PostgreSQL, MongoDB, Redis, Elasticsearch</td></tr>
+          <tr><th scope="row">Infrastructure</th><td>Docker, AWS EC2, CI/CD, Linux networking</td></tr>
+          <tr><th scope="row">Messaging and APIs</th><td>Kafka, GraphQL, JWT authentication</td></tr>
+          <tr><th scope="row">AI and ML</th><td>RAG, agentic systems</td></tr>
+        </tbody>
+      </table>
     </div>
   </section>
 
   <!-- Projects -->
   <section id="projects" class="section">
-    <div class="section-head">
-      <span class="section-eyebrow">What I've built</span>
-      <h2>Projects</h2>
-    </div>
-    <div class="grid">
-      <article class="card">
-        <h3>CollabNote</h3>
-        <p>Scalable backend for a collaborative note-taking app, built for horizontal scalability with clean API layering and production persistence patterns.</p>
-        <p><a class="button" href="https://github.com/NAF1S/CollabNote" target="_blank" rel="noopener">View on GitHub</a></p>
-      </article>
-      <article class="card">
-        <h3>Redis-from-Python</h3>
-        <p>A Redis server clone built from scratch in Python, including the core data structures and the RESP wire protocol.</p>
-        <p><a class="button" href="https://github.com/NAF1S/redisfrompython" target="_blank" rel="noopener">View on GitHub</a></p>
-      </article>
-      <article class="card">
-        <h3>PoridhiFrame</h3>
-        <p>A custom Python web framework built from the ground up — routing and request/response handling without magic.</p>
-        <p><a class="button" href="https://github.com/NAF1S/PoridhiFrame" target="_blank" rel="noopener">View on GitHub</a></p>
-      </article>
+    <div class="container">
+      <div class="head">
+        <h2>Projects</h2>
+        <p class="lead">Three things built from first principles.</p>
+      </div>
+      <ul class="rows rows--lead">
+        <li>
+          <span class="rows__title"><a href="https://github.com/NAF1S/CollabNote" target="_blank" rel="noopener">CollabNote</a></span>
+          <div class="rows__body">
+            <p>Scalable backend for a collaborative note-taking app, with clean API layering and production persistence patterns.</p>
+            <a class="rows__link" href="https://github.com/NAF1S/CollabNote" target="_blank" rel="noopener">View on GitHub</a>
+          </div>
+        </li>
+        <li>
+          <span class="rows__title"><a href="https://github.com/NAF1S/redisfrompython" target="_blank" rel="noopener">Redis-from-Python</a></span>
+          <div class="rows__body">
+            <p>A Redis server clone in Python, with the core data structures and the RESP wire protocol.</p>
+            <a class="rows__link" href="https://github.com/NAF1S/redisfrompython" target="_blank" rel="noopener">View on GitHub</a>
+          </div>
+        </li>
+        <li>
+          <span class="rows__title"><a href="https://github.com/NAF1S/PoridhiFrame" target="_blank" rel="noopener">PoridhiFrame</a></span>
+          <div class="rows__body">
+            <p>A custom Python web framework: routing and request/response handling, no magic.</p>
+            <a class="rows__link" href="https://github.com/NAF1S/PoridhiFrame" target="_blank" rel="noopener">View on GitHub</a>
+          </div>
+        </li>
+      </ul>
     </div>
   </section>
 
-  <!-- Achievements -->
+  <!-- Milestones -->
   <section id="achievements" class="section">
-    <div class="section-head">
-      <span class="section-eyebrow">Milestones</span>
-      <h2>Achievements</h2>
+    <div class="container">
+      <div class="head">
+        <h2>Milestones</h2>
+        <p class="lead">Where the competitive work landed.</p>
+      </div>
+      <ul class="rows">
+        <li>
+          <span class="rows__title"><span class="figure">1,290th</span> global</span>
+          <div class="rows__body">
+            <p class="rows__meta">Meta Hacker Cup 2025, Round 2</p>
+            <p>Top 1,300 finish in a worldwide open competition.</p>
+          </div>
+        </li>
+        <li>
+          <span class="rows__title"><span class="figure">50th</span> of 150+</span>
+          <div class="rows__body">
+            <p class="rows__meta">DUET Inter-University Programming Contest</p>
+            <p>Finished 50th among more than 150 teams.</p>
+          </div>
+        </li>
+        <li>
+          <span class="rows__title"><span class="figure">Pupil</span> rated</span>
+          <div class="rows__body">
+            <p class="rows__meta">Codeforces</p>
+            <p><a class="rows__link" href="https://codeforces.com/profile/NAF15" target="_blank" rel="noopener">View the profile</a></p>
+          </div>
+        </li>
+      </ul>
     </div>
-    <ul class="achievement-list">
-      <li><span class="achievement-title">Meta Hacker Cup 2025</span> — Ranked <strong>1,290th</strong> globally (Round 2).</li>
-      <li><span class="achievement-title">DUET Inter-University Programming Contest</span> — <strong>50th</strong> out of 150+ teams.</li>
-      <li><span class="achievement-title">Codeforces</span> — Rated <strong>Pupil</strong> · <a href="https://codeforces.com/profile/NAF15" target="_blank" rel="noopener">profile</a></li>
-    </ul>
   </section>
 
   <!-- Blog -->
-  <section id="blog" class="section">
-    <div class="section-head">
-      <span class="section-eyebrow">From the blog</span>
-      <h2>Latest Posts</h2>
+  <section id="blog" class="section section--well">
+    <div class="container">
+      <div class="head">
+        <h2>Writing</h2>
+        <p class="lead">Notes on backend engineering and competitive programming.</p>
+      </div>
+      {% assign recent_posts = site.posts | slice: 0, 3 %}
+      {% if recent_posts.size > 0 %}
+        <ul class="rows">
+          {% for post in recent_posts %}
+            <li>
+              <span class="rows__title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></span>
+              <div class="rows__body">
+                <p class="rows__meta">{{ post.date | date: "%B %d, %Y" }}</p>
+                {% if post.description %}<p>{{ post.description }}</p>{% endif %}
+              </div>
+            </li>
+          {% endfor %}
+        </ul>
+        <p><a class="link-quiet" href="{{ '/blog.html' | relative_url }}">All posts</a></p>
+      {% else %}
+        <p class="muted">No posts yet. The first one is on the way.</p>
+      {% endif %}
     </div>
-    {% assign recent_posts = site.posts | slice: 0, 3 %}
-    {% if recent_posts.size > 0 %}
-      <ul class="post-list">
-        {% for post in recent_posts %}
-          <li class="card post-item">
-            <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-            <p class="muted post-date">{{ post.date | date: "%B %d, %Y" }}</p>
-            {% if post.description %}<p>{{ post.description }}</p>{% endif %}
-          </li>
-        {% endfor %}
-      </ul>
-      <p><a class="button button-ghost" href="{{ '/blog.html' | relative_url }}">All posts →</a></p>
-    {% else %}
-      <p class="muted">No posts yet — coming soon.</p>
-    {% endif %}
   </section>
 
   <!-- Education -->
   <section id="education" class="section">
-    <div class="section-head">
-      <span class="section-eyebrow">Education</span>
-      <h2>Education</h2>
-    </div>
-    <div class="card education-card">
-      <h3>University of Dhaka</h3>
-      <p class="muted">B.Sc. in Leather Engineering</p>
-      <p class="muted">Expected graduation: 2027</p>
+    <div class="container">
+      <div class="head">
+        <h2>Education</h2>
+        <p class="lead">University of Dhaka, B.Sc. in Leather Engineering, expected 2027.</p>
+      </div>
+      <p>
+        A background in competitive programming sharpened the instinct for efficiency; a self-taught path
+        in backend systems turned it into things that run in production.
+      </p>
     </div>
   </section>
 
   <!-- Contact -->
-  <section id="contact" class="section">
-    <div class="section-head">
-      <span class="section-eyebrow">Get in touch</span>
-      <h2>Contact</h2>
+  <section id="contact" class="section section--graphite">
+    <div class="container">
+      <div class="head">
+        <h2>Get in touch</h2>
+        <p class="lead">Open to internships, collaborations and hard problems.</p>
+      </div>
+      <ul class="contact">
+        <li><span class="contact__label">Email</span><a href="mailto:lokmansharif000@gmail.com">lokmansharif000@gmail.com</a></li>
+        <li><span class="contact__label">GitHub</span><a href="https://github.com/NAF1S" target="_blank" rel="noopener">github.com/NAF1S</a></li>
+        <li><span class="contact__label">Codeforces</span><a href="https://codeforces.com/profile/NAF15" target="_blank" rel="noopener">codeforces.com/profile/NAF15</a></li>
+        <li><span class="contact__label">Location</span>Dhaka, Bangladesh</li>
+      </ul>
     </div>
-    <p>Open to internships, collaborations, and interesting problems. Reach out anytime.</p>
-    <ul class="contact-list">
-      <li><span class="contact-label">Email</span><a href="mailto:lokmansharif000@gmail.com">lokmansharif000@gmail.com</a></li>
-      <li><span class="contact-label">GitHub</span><a href="https://github.com/NAF1S" target="_blank" rel="noopener">github.com/NAF1S</a></li>
-      <li><span class="contact-label">Codeforces</span><a href="https://codeforces.com/profile/NAF15" target="_blank" rel="noopener">codeforces.com/profile/NAF15</a></li>
-      <li><span class="contact-label">Location</span>Dhaka, Bangladesh</li>
-    </ul>
   </section>
 </main>
+
+<script>
+  (function () {
+    var canvas = document.getElementById('field');
+    if (!canvas) return;
+    var ctx = canvas.getContext('2d');
+    var cellW = 8, cellH = 16;
+    var ramp = [' ', '.', ':', '-', '=', '+', '*', '#', '%', '@'];
+    var words = ['CollabNote', 'Redis-from-Python', 'PoridhiFrame', '1290'];
+    var lens = { x: -1, y: -1 };
+
+    var cs = getComputedStyle(document.documentElement);
+    var glyphStops = [
+      cs.getPropertyValue('--color-glyph-1').trim() || 'oklch(89% 0.025 254)',
+      cs.getPropertyValue('--color-glyph-2').trim() || 'oklch(81% 0.045 255)',
+      cs.getPropertyValue('--color-glyph-3').trim() || 'oklch(70% 0.085 256)',
+      cs.getPropertyValue('--color-glyph-4').trim() || 'oklch(60% 0.13 257)'
+    ];
+
+    function size() {
+      var rect = canvas.parentElement.getBoundingClientRect();
+      var dpr = window.devicePixelRatio || 1;
+      canvas.width = Math.max(1, Math.round(rect.width * dpr));
+      canvas.height = Math.max(1, Math.round(rect.height * dpr));
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function noise(x, y) {
+      var n = Math.sin(x * 127.1 + y * 311.7) * 43758.5453;
+      return n - Math.floor(n);
+    }
+
+    function pickColour(v) {
+      var t = v / 9;
+      return glyphStops[Math.min(glyphStops.length - 1, Math.floor(t * glyphStops.length))];
+    }
+
+    function draw() {
+      var w = canvas.parentElement.clientWidth;
+      var h = canvas.parentElement.clientHeight;
+      var cols = Math.ceil(w / cellW);
+      var rows = Math.ceil(h / cellH);
+      ctx.clearRect(0, 0, w, h);
+      for (var y = 0; y < rows; y++) {
+        for (var x = 0; x < cols; x++) {
+          var word = words[(x + y) % words.length];
+          var ci = (x + y * 3) % word.length;
+          var hit = word.charCodeAt(ci) % 10;
+          var n = noise(x, y);
+          // Cells near the pointer brighten one step (the one signal)
+          if (lens.x >= 0) {
+            var dx = x * cellW - lens.x, dy = y * cellH - lens.y;
+            if (dx * dx + dy * dy < 60 * 60) n = Math.min(1, n + 0.35);
+          }
+          var glyph = n > 0.62 ? ramp[Math.min(9, Math.floor(hit * 0.4 + n * 6))] : ' ';
+          if (glyph !== ' ') {
+            ctx.fillStyle = pickColour(hit);
+            ctx.font = '500 ' + cellH + 'px "JetBrains Mono", monospace';
+            ctx.textBaseline = 'top';
+            ctx.fillText(glyph, x * cellW, y * cellH);
+          }
+        }
+      }
+    }
+
+    var raf = 0;
+    function onMove(e) {
+      var r = canvas.getBoundingClientRect();
+      lens.x = e.clientX - r.left;
+      lens.y = e.clientY - r.top;
+      if (!raf) raf = requestAnimationFrame(function () { raf = 0; draw(); });
+    }
+    function onLeave() {
+      lens.x = -1; lens.y = -1;
+      draw();
+    }
+    canvas.parentElement.addEventListener('pointermove', onMove, { passive: true });
+    canvas.parentElement.addEventListener('pointerleave', onLeave);
+
+    window.addEventListener('resize', function () { size(); draw(); });
+    size();
+    draw();
+  })();
+</script>

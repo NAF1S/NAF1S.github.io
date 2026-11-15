@@ -1,29 +1,32 @@
 ---
 layout: default
 title: Blog
-description: Blog posts by Lokman Sharif — notes on backend engineering, competitive programming, and things I'm learning.
+description: Blog posts by Lokman Sharif, notes on backend engineering, competitive programming, and things I’m learning.
 ---
-<main id="main" class="container">
+<main id="main">
   <section class="section">
-    <div class="section-head">
-      <span class="section-eyebrow">Writing</span>
-      <h1>Blog</h1>
-    </div>
-    <p class="muted">Notes on backend engineering, competitive programming, and what I'm learning along the way.</p>
+    <div class="container">
+      <div class="head">
+        <h1>Blog</h1>
+        <p class="lead">Notes on backend engineering, competitive programming, and what I’m learning.</p>
+      </div>
 
-    {% if site.posts.size > 0 %}
-      <ul class="post-list">
-        {% for post in site.posts %}
-          <li class="card post-item">
-            <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
-            <p class="post-meta muted"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %d, %Y" }}</time></p>
-            {% if post.description %}<p>{{ post.description }}</p>{% endif %}
-          </li>
-        {% endfor %}
-      </ul>
-    {% else %}
-      <p class="muted">No posts yet. Add your first post to the <code>_posts</code> folder and it will appear here automatically.</p>
-    {% endif %}
+      {% if site.posts.size > 0 %}
+        <ul class="rows">
+          {% for post in site.posts %}
+            <li>
+              <span class="rows__title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></span>
+              <div class="rows__body">
+                <p class="rows__meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %d, %Y" }}</time></p>
+                {% if post.description %}<p>{{ post.description }}</p>{% endif %}
+              </div>
+            </li>
+          {% endfor %}
+        </ul>
+      {% else %}
+        <p>No posts yet. Add your first post to the <code>_posts</code> folder and it will appear here.</p>
+      {% endif %}
+    </div>
   </section>
 </main>
 
