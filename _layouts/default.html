@@ -3,87 +3,51 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title and page.title != 'Home' %}{{ page.title }}: {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+  <title>{% if page.title and page.title != 'Home' %}{{ page.title }} — {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
   <meta name="description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
-  <meta name="theme-color" content="#f5f6fb">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='12' fill='%23f5f6fb'/%3E%3Crect x='6' y='6' width='88' height='88' rx='8' fill='none' stroke='%232a4de6' stroke-width='6'/%3E%3Ctext x='50' y='68' font-size='46' font-family='sans-serif' font-weight='600' fill='%23222f5b' text-anchor='middle'%3ELS%3C/text%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&family=IBM+Plex+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+  <meta name="author" content="{{ site.author }}">
+  <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/stylesheet.css' | relative_url }}">
   {% seo %}
   <link rel="alternate" type="application/rss+xml" title="{{ site.title }} — Feed" href="{{ '/feed.xml' | relative_url }}">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <table class="site-table">
+    <tbody>
+      <tr>
+        <td class="site-cell">
+          <table class="content-table">
+            <tbody>
+              <tr>
+                <td class="section-copy">
+                  <p class="name"><a href="{{ '/' | relative_url }}">{{ site.author }}</a></p>
+                  <p class="link-row">
+                    <a href="{{ '/' | relative_url }}">Home</a> &nbsp;/&nbsp;
+                    <a href="{{ '/blog.html' | relative_url }}">Blog</a> &nbsp;/&nbsp;
+                    <a href="mailto:lokmansharif000@gmail.com">Email</a> &nbsp;/&nbsp;
+                    <a href="https://github.com/NAF1S" target="_blank" rel="noreferrer">Github</a> &nbsp;/&nbsp;
+                    <a href="https://codeforces.com/profile/NAF15" target="_blank" rel="noreferrer">Codeforces</a>
+                  </p>
+                </td>
+              </tr>
+            </tbody>
+          </table>
 
-  <header class="site-header" id="site-header">
-    <div class="site-header__banner">
-      <div class="container">
-        <span>Open to internships and collaboration</span>
-        <a href="{{ '/#contact' | relative_url }}">Get in touch</a>
-      </div>
-    </div>
-    <div class="site-header__bar">
-      <div class="container">
-        <a class="brand" href="{{ '/' | relative_url }}" aria-label="Lokman Sharif, home">LS</a>
-        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
-        <ul id="primary-nav" class="nav" aria-label="Primary">
-          <li><a href="{{ '/' | relative_url }}#work">Work</a></li>
-          <li><a href="{{ '/' | relative_url }}#stack">Stack</a></li>
-          <li><a href="{{ '/' | relative_url }}#projects">Projects</a></li>
-          <li><a href="{{ '/blog.html' | relative_url }}">Blog</a></li>
-          <li><a href="{{ '/' | relative_url }}#contact">Contact</a></li>
-        </ul>
-      </div>
-    </div>
-  </header>
+          {{ content }}
 
-  {{ content }}
-
-  <footer class="site-footer">
-    <div class="container">
-      <span class="site-footer__brand">Lokman Sharif</span>
-      <nav aria-label="Footer">
-        <ul>
-          <li><a href="{{ '/' | relative_url }}#projects">Projects</a></li>
-          <li><a href="{{ '/blog.html' | relative_url }}">Blog</a></li>
-          <li><a href="https://github.com/NAF1S" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="https://codeforces.com/profile/NAF15" target="_blank" rel="noopener">Codeforces</a></li>
-          <li><a href="mailto:lokmansharif000@gmail.com">Email</a></li>
-        </ul>
-      </nav>
-      <p class="site-footer__line">Backend developer and competitive programmer in Dhaka, Bangladesh.</p>
-    </div>
-  </footer>
-
-  <script>
-    (function () {
-      // Mobile nav toggle
-      var btn = document.querySelector('.nav-toggle');
-      var list = document.getElementById('primary-nav');
-      if (btn && list) {
-        btn.addEventListener('click', function () {
-          var expanded = btn.getAttribute('aria-expanded') === 'true';
-          btn.setAttribute('aria-expanded', String(!expanded));
-          list.classList.toggle('is-open');
-        });
-        list.addEventListener('click', function () {
-          btn.setAttribute('aria-expanded', 'false');
-          list.classList.remove('is-open');
-        });
-      }
-
-      // Retracting banner on scroll
-      var header = document.getElementById('site-header');
-      if (header) {
-        var onScroll = function () {
-          header.classList.toggle('is-scrolled', window.scrollY > 32);
-        };
-        window.addEventListener('scroll', onScroll, { passive: true });
-        onScroll();
-      }
-    })();
-  </script>
+          <table class="content-table">
+            <tbody>
+              <tr>
+                <td class="footer-cell">
+                  <p>© 2026 {{ site.author }}</p>
+                  <p>Template from <a href="https://jonbarron.info/" target="_blank" rel="noreferrer">Jon Barron</a></p>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </td>
+      </tr>
+    </tbody>
+  </table>
 </body>
 </html>

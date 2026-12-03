@@ -5,6 +5,10 @@ description: >-
   Portfolio, projects, and blog.
 author: Lokman Sharif
 
+# GitHub Pages user site — served from the domain root
+url: "https://naf1s.github.io"
+baseurl: ""
+
 # Build settings
 markdown: kramdown
 permalink: /blog/:year/:month/:day/:title/
@@ -27,5 +31,6 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - .gitignore
-  - "*.pdf"
+  - .idea
+  - .hallmark
   - remote

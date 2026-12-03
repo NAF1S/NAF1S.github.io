@@ -1,0 +1,295 @@
+/* Lato — matching the Jon Barron / Metalicana template */
+@font-face {
+  font-family: 'Lato';
+  font-style: italic;
+  font-weight: 400;
+  src: local('Lato Italic'), local('Lato-Italic'), url(https://fonts.gstatic.com/s/lato/v15/S6u8w4BMUTPHjxsAXC-qNiXg7Q.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Lato';
+  font-style: italic;
+  font-weight: 700;
+  src: local('Lato Bold Italic'), local('Lato-BoldItalic'), url(https://fonts.gstatic.com/s/lato/v15/S6u_w4BMUTPHjxsI5wq_Gwftx9897g.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Lato Regular'), local('Lato-Regular'), url(https://fonts.gstatic.com/s/lato/v15/S6uyw4BMUTPHjx4wXiWtFCc.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 700;
+  src: local('Lato Bold'), local('Lato-Bold'), url(https://fonts.gstatic.com/s/lato/v15/S6u9w4BMUTPHh6UVSwiPGQ3q5d0.woff2) format('woff2');
+}
+
+* { box-sizing: border-box; }
+
+a {
+  color: #1772d0;
+  text-decoration: none;
+}
+
+a:focus,
+a:hover {
+  color: #f09228;
+  text-decoration: none;
+}
+
+body,
+td,
+th,
+tr,
+p,
+a {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+body {
+  margin: 8px;
+  color: #000;
+  background: #fff;
+}
+
+strong,
+b {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+h2 {
+  margin: 0;
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 22px;
+  font-weight: normal;
+}
+
+p { line-height: normal; }
+
+.papertitle {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 1.1em;
+  font-weight: 700;
+}
+
+.name {
+  margin: 0;
+  padding-top: 20px;
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 32px;
+  text-align: center;
+}
+
+.site-table {
+  width: 100%;
+  max-width: 800px;
+  margin-right: auto;
+  margin-left: auto;
+  border: 0;
+  border-spacing: 0;
+  border-collapse: separate;
+}
+
+.site-cell { padding: 0; }
+
+.content-table {
+  width: 100%;
+  margin-right: auto;
+  margin-left: auto;
+  border: 0;
+  border-spacing: 0;
+  border-collapse: separate;
+}
+
+.intro-copy {
+  width: 63%;
+  padding: 2.5%;
+  vertical-align: middle;
+}
+
+.intro-copy--full {
+  width: 100%;
+  padding: 2.5% 8%;
+  text-align: center;
+}
+
+.intro-copy--full p { text-align: center; }
+
+.link-row { text-align: center; }
+
+.social-icon {
+  width: 14px;
+  height: 14px;
+  margin-right: 4px;
+  vertical-align: -2px;
+  fill: currentColor;
+}
+
+.section-copy {
+  width: 100%;
+  padding: 16px;
+  vertical-align: middle;
+}
+
+.section-copy h2 + p {
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.section-title {
+  width: 100%;
+  margin: 0 auto;
+  padding: 16px;
+  border: 0;
+  border-spacing: 0;
+}
+
+.logo-cell {
+  width: 20%;
+  padding: 16px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.colored-box {
+  display: inline-block;
+  padding: 20px;
+  border-radius: 10px;
+  color: #000;
+}
+
+.education-logo { padding: 0; }
+.education-logo img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 150px;
+  margin: 0 auto;
+  object-fit: contain;
+}
+.education-copy { padding: 16px; }
+.university-name { font-size: 25px; }
+.degree { font-size: 15px; }
+
+.project-table { border-spacing: 0; }
+.project-table tr { transition: background-color .15s ease-in-out; }
+.project-table tr:not(.highlight-row):hover { background: #fafafa; }
+.highlight-row { background: #ffffd0; }
+
+.project-copy {
+  width: 100%;
+  padding: 16px;
+  vertical-align: middle;
+}
+
+.project-copy p { margin: 10px 0; }
+
+.experience-table tr { vertical-align: middle; }
+.work-mark-cell { width: 20%; padding: 16px; text-align: center; }
+.work-copy { width: 80%; padding: 16px; }
+.work-copy p { margin-bottom: 0; }
+
+.work-logo {
+  display: block;
+  width: 110px;
+  height: 110px;
+  margin: auto;
+  object-fit: contain;
+}
+
+.additional-table tr { vertical-align: middle; }
+.additional-label-cell { width: 20%; padding: 16px; text-align: center; }
+.additional-copy { width: 80%; padding: 16px; }
+.additional-copy p { margin-bottom: 0; }
+
+.additional-table--plain .additional-copy { width: 100%; }
+.additional-table--plain tr + tr .additional-copy { border-top: 1px solid #eee; }
+
+.additional-logo {
+  display: block;
+  width: 110px;
+  height: 110px;
+  margin: auto;
+  object-fit: contain;
+}
+
+.achievement-table tr { vertical-align: middle; }
+.achievement-copy { padding: 14px 16px; }
+.achievement-table tr + tr .achievement-copy { border-top: 1px solid #eee; }
+
+.stack-table tr { vertical-align: top; }
+.stack-table th {
+  width: 26%;
+  padding: 10px 16px;
+  font-weight: 700;
+  text-align: left;
+}
+.stack-table td { padding: 10px 16px; }
+.stack-table tr + tr th,
+.stack-table tr + tr td { border-top: 1px solid #eee; }
+
+.post-meta { color: gray; }
+
+.post-content { margin-top: 12px; }
+.post-content p { margin: 0 0 12px; }
+.post-content h2 { margin: 24px 0 8px; }
+.post-content h3 { margin: 20px 0 8px; font-size: 16px; }
+.post-content ul,
+.post-content ol { margin: 0 0 12px; padding-left: 22px; }
+.post-content li { margin-bottom: 4px; }
+.post-content code {
+  padding: 1px 4px;
+  border-radius: 3px;
+  background: #f2f2f2;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+}
+.post-content pre {
+  overflow-x: auto;
+  padding: 12px;
+  border-radius: 4px;
+  background: #f7f7f7;
+}
+.post-content pre code { padding: 0; background: none; }
+.post-content blockquote {
+  margin: 0 0 12px;
+  padding-left: 12px;
+  border-left: 3px solid #ddd;
+  color: #555;
+}
+.post-content img { max-width: 100%; height: auto; }
+
+.footer-cell {
+  padding: 0;
+  text-align: center;
+}
+
+.footer-cell p {
+  margin: 5px 0;
+  color: gray;
+  font-size: 10px;
+}
+
+.footer-cell a { font-size: 10px; }
+
+@media (max-width: 600px) {
+  body { margin: 0; }
+  .intro-copy { display: block; width: 100%; max-width: 100%; padding: 16px; }
+  .intro-copy--full { padding: 16px; }
+  .project-copy { padding: 10px 16px; }
+  .logo-cell { width: 32%; padding: 10px; }
+  .education-copy { padding: 10px; }
+  .university-name { font-size: 21px; }
+  .work-mark-cell { width: 28%; padding: 10px; }
+  .work-copy { width: 72%; padding: 10px; }
+  .work-logo { width: 82px; height: 82px; }
+  .additional-label-cell { width: 28%; padding: 10px; }
+  .additional-copy { width: 72%; padding: 10px; }
+  .additional-logo { width: 82px; height: 82px; }
+  .achievement-copy { padding: 10px 16px; }
+  .stack-table th { width: 34%; padding: 8px 10px; }
+  .stack-table td { padding: 8px 10px; }
+}

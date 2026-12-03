@@ -12,8 +12,5 @@ Gemfile.lock
 .idea/
 .DS_Store
 
-# Personal files not meant for the public site
-*.pdf
-
 # Local deploy target (contains its own .git)
 remote/

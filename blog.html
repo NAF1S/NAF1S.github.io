@@ -1,32 +1,35 @@
 ---
 layout: default
 title: Blog
-description: Blog posts by Lokman Sharif, notes on backend engineering, competitive programming, and things I’m learning.
+description: Notes on backend engineering, competitive programming, and what I'm learning.
 ---
-<main id="main">
-  <section class="section">
-    <div class="container">
-      <div class="head">
-        <h1>Blog</h1>
-        <p class="lead">Notes on backend engineering, competitive programming, and what I’m learning.</p>
-      </div>
-
-      {% if site.posts.size > 0 %}
-        <ul class="rows">
-          {% for post in site.posts %}
-            <li>
-              <span class="rows__title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></span>
-              <div class="rows__body">
-                <p class="rows__meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %d, %Y" }}</time></p>
-                {% if post.description %}<p>{{ post.description }}</p>{% endif %}
-              </div>
-            </li>
-          {% endfor %}
-        </ul>
-      {% else %}
-        <p>No posts yet. Add your first post to the <code>_posts</code> folder and it will appear here.</p>
-      {% endif %}
-    </div>
-  </section>
-</main>
-
+<table class="section-title">
+  <tbody>
+    <tr>
+      <td>
+        <h2>Blog</h2>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<table class="content-table project-table">
+  <tbody>
+    {% if site.posts.size > 0 %}
+      {% for post in site.posts %}
+        <tr>
+          <td class="project-copy">
+            <a href="{{ post.url | relative_url }}"><span class="papertitle">{{ post.title }}</span></a><br>
+            <em>{{ post.date | date: "%B %d, %Y" }}</em>
+            {% if post.description %}<p>{{ post.description }}</p>{% endif %}
+          </td>
+        </tr>
+      {% endfor %}
+    {% else %}
+      <tr>
+        <td class="project-copy">
+          <p>No posts yet. Add your first post to the <code>_posts</code> folder and it will appear here.</p>
+        </td>
+      </tr>
+    {% endif %}
+  </tbody>
+</table>

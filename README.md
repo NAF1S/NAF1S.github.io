@@ -1,20 +1,24 @@
-
 # Lokman Sharif — Portfolio & Blog
 
-A lightweight, responsive portfolio and blog built with **Jekyll**. It deploys to GitHub Pages automatically — no extra setup, no frameworks, no build tools. Just HTML + CSS + a few lines of JavaScript.
+A single-page portfolio and blog built with **Jekyll**, using the
+[Jon Barron](https://jonbarron.info/) academic template layout. Deploys to GitHub Pages
+automatically — no frameworks, no build tooling beyond Jekyll itself.
 
 ## Project structure
 
 ```
 .
-├── _config.yml            # Site title, description, plugins, URL rules
-├── index.html             # Home page (hero, about, skills, projects, etc.)
-├── blog.html              # Blog listing page
-├── style.css              # All styles (dark/light mode, responsive)
+├── _config.yml              # Site title, description, plugins, permalinks
+├── index.html               # Home page (intro, education, skills, achievements, projects)
+├── blog.html                # Blog listing page
+├── stylesheet.css           # All styles (Lato, 800px centered table layout, mobile breakpoint)
+├── favicon.svg              # Site icon
+├── images/                  # Profile photo and logos
+├── cv/                      # CV PDF linked from the intro
 ├── _layouts/
-│   ├── default.html       # Shared header / nav / footer
-│   └── post.html          # Single blog post layout
-└── _posts/                # ← Put blog posts here
+│   ├── default.html         # Shared shell for blog pages
+│   └── post.html            # Single blog post layout
+└── _posts/                  # ← Put blog posts here
 ```
 
 ## How to add a blog post
@@ -34,26 +38,34 @@ tags:
 Your post content in Markdown...
 ```
 
-That's it — the post automatically appears on the homepage and the blog page.
+That's it — the post automatically appears on the blog page.
 
 ## How to edit your info
 
-Everything lives in `index.html`:
+Everything lives in `index.html`, in the same order it appears on the page:
 
-| Section    | Where to edit                                    |
-| ---------- | ------------------------------------------------ |
-| Hero       | `index.html` top section                         |
-| About      | `#about` section                                 |
-| Skills     | `#skills` section                                |
-| Projects   | `#projects` section (add/remove cards)           |
-| Achievements | `#achievements` section                        |
-| Contact    | `#contact` section (email, GitHub, Codeforces)   |
+| Section          | Where to edit                                  |
+| ---------------- | ---------------------------------------------- |
+| Intro + links    | First `.content-table` (name, bio, Email/CV/Github/Codeforces) |
+| What I Do        | `.section-copy` block                          |
+| Education        | Education table (logo + degree + dates)        |
+| Technical Skills | `.stack-table` rows                            |
+| Achievements     | `.achievement-table` rows                      |
+| Projects         | `.project-table` rows                          |
+| Writing          | Link to `blog.html`                            |
 
-Colors and spacing live in `style.css` (top of the file has the color tokens). Dark/light mode is automatic and follows the visitor's system setting.
+## Assets to replace
+
+The repo ships with placeholders so the layout renders immediately:
+
+- `images/profile.svg` — replace with your photo (e.g. `images/profile.jpg`, then update the
+  two `images/profile.svg` references in `index.html`).
+- `images/du-logo.svg` — replace with the University of Dhaka seal if you have a licensed copy.
+- `cv/Lokman_Sharif_CV.pdf` — your CV, linked from the intro.
 
 ## Run locally (optional)
 
-Requires Ruby and Bundler:
+Requires Ruby 3+ and Bundler:
 
 ```bash
 bundle install
@@ -64,7 +76,7 @@ Then open http://localhost:4000
 
 ## Deploy to GitHub Pages
 
-The repo is already a GitHub Pages user site (`NAF1S.github.io`), so deployment is just pushing to `main`:
+The repo is a GitHub Pages user site (`NAF1S.github.io`), so deployment is just pushing to `main`:
 
 ```bash
 git add .
@@ -72,7 +84,8 @@ git commit -m "Update portfolio"
 git push origin main
 ```
 
-GitHub Pages builds and publishes automatically at **https://naf1s.github.io** (make sure Pages is enabled for the `main` branch — usually it is by default for `username.github.io` repos).
+GitHub Pages builds and publishes automatically at **https://naf1s.github.io**.
 
-> Note: the resume PDF and other private files are listed in `.gitignore` so they are never published. Your phone number is intentionally not shown on the public site — add it in the `#contact` section of `index.html` if you want it visible. If you add a LinkedIn URL, link it there too.
+## Credits
 
+Layout based on the [Jon Barron](https://jonbarron.info/) academic website template.
