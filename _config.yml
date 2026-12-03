@@ -11,7 +11,9 @@ baseurl: ""
 
 # Build settings
 markdown: kramdown
-permalink: /blog/:year/:month/:day/:title/
+# "pretty" emits pages as directories (blog.html -> /blog/), which is what
+# GitHub Pages serves. Keep links pointing at /blog/ to match.
+permalink: pretty
 
 # GitHub Pages plugins (whitelisted automatically on GitHub Pages)
 plugins:

@@ -10,7 +10,7 @@ automatically — no frameworks, no build tooling beyond Jekyll itself.
 .
 ├── _config.yml              # Site title, description, plugins, permalinks
 ├── index.html               # Home page (intro, education, skills, achievements, projects)
-├── blog.html                # Blog listing page
+├── blog.html                # Blog listing page (served at /blog/)
 ├── stylesheet.css           # All styles (Lato, 800px centered table layout, mobile breakpoint)
 ├── favicon.svg              # Site icon
 ├── images/                  # Profile photo and logos
@@ -52,7 +52,7 @@ Everything lives in `index.html`, in the same order it appears on the page:
 | Technical Skills | `.stack-table` rows                            |
 | Achievements     | `.achievement-table` rows                      |
 | Projects         | `.project-table` rows                          |
-| Writing          | Link to `blog.html`                            |
+| Writing          | Link to `blog/`                                |
 
 ## Assets to replace
 
